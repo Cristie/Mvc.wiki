@@ -1,4 +1,4 @@
-Welcome to the [Mvc](https://github.com/Cristie/Mvc) Wiki
+Welcome to the https://github.com/Cristie/Mvc[Mvc] Wiki.
 
 https://azure.microsoft.com/en-us/[Cristie on Microsoft Azure]
 
